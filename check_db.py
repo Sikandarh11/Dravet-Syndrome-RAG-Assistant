@@ -31,6 +31,8 @@ def check_database():
     except Exception as e:
         print(f"Error: {e}")
         import traceback
+import utils.transport
+import utils.session
         traceback.print_exc()
 
 
